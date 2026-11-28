@@ -1,0 +1,27 @@
+{
+  "scope": "Exact copies within the originating repository's Actions evidence. No release, deployment, flash or new qualification.",
+  "inputs": [
+    {
+      "id": 13417865893,
+      "run": 42033171036,
+      "sha": "9722ccf1c38962dec121c869c1928a9fa4ef3880",
+      "name": "watch-wifi-local-local-9722ccf1c38962dec121c869c1928a9fa4ef3880",
+      "bytes": 70904059,
+      "digest": "sha256:8b07dc19d5c872edb34d1fcf21dcd9a1c92f87e37b996766fa7f6f675374b8cd",
+      "expires_at": "2026-12-05T13:14:21Z",
+      "workflow": ".github/workflows/wifi-local-native.yml",
+      "repo_id": 1402228172
+    },
+    {
+      "id": 13416614448,
+      "run": 42033171036,
+      "sha": "9722ccf1c38962dec121c869c1928a9fa4ef3880",
+      "name": "watch-wifi-local-baseline-9722ccf1c38962dec121c869c1928a9fa4ef3880",
+      "bytes": 66995681,
+      "digest": "sha256:c6a967121aa7297d05992c8cd6a79f55a12a2db0be6c2d2d973d75f2a15c1455",
+      "expires_at": "2026-12-05T13:14:24Z",
+      "workflow": ".github/workflows/wifi-local-native.yml",
+      "repo_id": 1402228172
+    }
+  ]
+}

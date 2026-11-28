@@ -1,0 +1,89 @@
+{
+  "pull_request": 92,
+  "original_head": "9722ccf1c38962dec121c869c1928a9fa4ef3880",
+  "reported_base": "81dbde86969615f7378cc03c5800960a9092e076",
+  "scope": "Historical isolated per-target Wi-Fi dependency; not shared app acceptance or live allocator proof.",
+  "total_file_versions": 9,
+  "matched_active": 0,
+  "archive_files": [
+    {
+      "original": ".github/workflows/wifi-local-native.yml",
+      "retained": "docs/watch-source-history/isolated-native-wifi/source/.github/workflows/wifi-local-native.yml",
+      "mode": "100644",
+      "sha": "7df71270cb4364cbdf86b5da23133f54bd86010d",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/wifi-local-native/README.md",
+      "retained": "docs/watch-source-history/isolated-native-wifi/source/docs/wifi-local-native/README.md",
+      "mode": "100644",
+      "sha": "dee6f73e79ed4c5b09090a8a986a452cf1771078",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/wifi-local-native/source-pins.json",
+      "retained": "docs/watch-source-history/isolated-native-wifi/source/docs/wifi-local-native/source-pins.json",
+      "mode": "100644",
+      "sha": "89dc0aab0974c969af0da56e6ff686d50f5958cf",
+      "kind": "copied"
+    },
+    {
+      "original": "profiles/wifi-local-native-qualification.cmake",
+      "retained": "docs/watch-source-history/isolated-native-wifi/source/profiles/wifi-local-native-qualification.cmake",
+      "mode": "100644",
+      "sha": "50467cc53e9de191282a3cc34a05d442f16f55d4",
+      "kind": "copied"
+    },
+    {
+      "original": "profiles/wifi-local-native-qualification.h",
+      "retained": "docs/watch-source-history/isolated-native-wifi/source/profiles/wifi-local-native-qualification.h",
+      "mode": "100644",
+      "sha": "9ec535a7e912b51672a75de2442568cea5851726",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/build_wifi_local_native.py",
+      "retained": "docs/watch-source-history/isolated-native-wifi/source/scripts/build_wifi_local_native.py",
+      "mode": "100644",
+      "sha": "45e288eb91744eac072f1dc57087516b72a53361",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/test_wifi_local_native.py",
+      "retained": "docs/watch-source-history/isolated-native-wifi/source/scripts/test_wifi_local_native.py",
+      "mode": "100644",
+      "sha": "c2f52469a41199008274233abfe9bc96647c7303",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/wifi_local_native_contract.py",
+      "retained": "docs/watch-source-history/isolated-native-wifi/source/scripts/wifi_local_native_contract.py",
+      "mode": "100644",
+      "sha": "8b14b2c92199848533406c9d7abf3a1705104d8a",
+      "kind": "copied"
+    },
+    {
+      "original": "tests/wifi_local_native/layout.cpp",
+      "retained": "docs/watch-source-history/isolated-native-wifi/source/tests/wifi_local_native/layout.cpp",
+      "mode": "100644",
+      "sha": "7959ae1d85fbe47f93f38c9619138227ce9abef9",
+      "kind": "copied"
+    }
+  ],
+  "historical_artifacts": [
+    {
+      "id": 13417865893,
+      "digest": "sha256:8b07dc19d5c872edb34d1fcf21dcd9a1c92f87e37b996766fa7f6f675374b8cd",
+      "expires_at": "2026-12-05T13:14:21Z",
+      "original_url": "https://github.com/michaelrolphone-cmyk/RiscRTE-T-Watch-S3/actions/runs/42033171036/artifacts/13417865893",
+      "status": "metadata verified only; binary custody not claimed"
+    },
+    {
+      "id": 13416614448,
+      "digest": "sha256:c6a967121aa7297d05992c8cd6a79f55a12a2db0be6c2d2d973d75f2a15c1455",
+      "expires_at": "2026-12-05T13:14:24Z",
+      "original_url": "https://github.com/michaelrolphone-cmyk/RiscRTE-T-Watch-S3/actions/runs/42033171036/artifacts/13416614448",
+      "status": "metadata verified only; binary custody not claimed"
+    }
+  ]
+}

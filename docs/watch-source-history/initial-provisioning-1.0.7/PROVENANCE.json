@@ -1,0 +1,710 @@
+{
+  "pull_request": 47,
+  "original_head": "04aa4848fe8b568d8b567036d7f791016169f318",
+  "reported_base": "649b897ae928b388c2d1e125f88f7390e827bf79",
+  "scope": "Historical initial 1.0.7 provisioning recipe, not current or selected.",
+  "total_file_versions": 100,
+  "matched_active": 0,
+  "archive_files": [
+    {
+      "original": ".github/workflows/initial-provisioning.yml",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/.github/workflows/initial-provisioning.yml",
+      "mode": "100644",
+      "sha": "7fd94d3f4615ca1b7a88dd60ef535c899bb20e40",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/INITIAL_PROVISIONING.md",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/docs/INITIAL_PROVISIONING.md",
+      "mode": "100644",
+      "sha": "f69059ffb125d01939ba763292828bbb1fc8c4e6",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/deployments/watch-1.0.7/COMPLETE",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/deployments/watch-1.0.7/COMPLETE",
+      "mode": "100644",
+      "sha": "f1ce82d38169e37c0ccafff28a985606a56a742f",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/deployments/watch-1.0.7/deployment.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/deployments/watch-1.0.7/deployment.json",
+      "mode": "100644",
+      "sha": "cdf363cf3f615cbc9736895d78bd9c32a19b8631",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/deployments/watch-1.0.7/inventory.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/deployments/watch-1.0.7/inventory.json",
+      "mode": "100644",
+      "sha": "af2428a48274d46fc75338f50d7d7acea073b0c3",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/COMPLETE",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/COMPLETE",
+      "mode": "100644",
+      "sha": "b77fb8d5eb4680953fb87d2604836bc80b9a23da",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/LICENSES.zip",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/LICENSES.zip",
+      "mode": "100644",
+      "sha": "e8499c1f145c61817e4577973b70d2d14515733a",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/alarm-service/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/alarm-service/driver.elf",
+      "mode": "100644",
+      "sha": "179ebdbe4074e672c6d5f89f1c583e0f50936b6a",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/alarm-service/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/alarm-service/manifest.json",
+      "mode": "100644",
+      "sha": "6671bd390aec0abe73cf12105340312a20dfd172",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/alarms.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/alarms.elf",
+      "mode": "100644",
+      "sha": "176f07bc4c950e579d76d772234261b4cd559a42",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/alarms.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/alarms.json",
+      "mode": "100644",
+      "sha": "91b4b46d30da2d6c745ddf9476874b966604f8e8",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/app_store.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/app_store.elf",
+      "mode": "100644",
+      "sha": "6bbcee9c71460cb596cb97d33ec886c63037e7cb",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/app_store.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/app_store.json",
+      "mode": "100644",
+      "sha": "79cf65b687a8c51ed36ffda899407bf3bf993c8e",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/audio_spectrum.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/audio_spectrum.elf",
+      "mode": "100644",
+      "sha": "1eea81e69765b77fd10cab26793ef98d11b09021",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/audio_spectrum.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/audio_spectrum.json",
+      "mode": "100644",
+      "sha": "d34e6166bea8101cecb848600d3972b7cc551c9d",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/battery-telem/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/battery-telem/driver.elf",
+      "mode": "100644",
+      "sha": "7bb0260281cdaa1b43e3c9f9d7cb297441ad8f3a",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/battery-telem/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/battery-telem/manifest.json",
+      "mode": "100644",
+      "sha": "6344522491f0c575ab6d0800f80c7b65ac983161",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/battery.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/battery.elf",
+      "mode": "100644",
+      "sha": "5c04794e6526424c0b73c9839f5e7d882af0ce5b",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/battery.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/battery.json",
+      "mode": "100644",
+      "sha": "749f2c6c605e377241345a716d814123c90fe492",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/ble-hid/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/ble-hid/driver.elf",
+      "mode": "100644",
+      "sha": "aa0f012272283d39f7125e6b187210a25c97ce1b",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/ble-hid/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/ble-hid/manifest.json",
+      "mode": "100644",
+      "sha": "5272d26c78ab6e65d9a1d977aa677892a4feb7b8",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/ble-sensors/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/ble-sensors/driver.elf",
+      "mode": "100644",
+      "sha": "2e091d974fe2e1940279fae85899548dc1c49735",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/ble-sensors/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/ble-sensors/manifest.json",
+      "mode": "100644",
+      "sha": "cdf75386e0c41f8f11a8998adb431c2f9df47883",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/ble-telemetry/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/ble-telemetry/driver.elf",
+      "mode": "100644",
+      "sha": "4e271f3a30c76110de56c5bf478d95e882ee0973",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/ble-telemetry/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/ble-telemetry/manifest.json",
+      "mode": "100644",
+      "sha": "20abd6158b09f472e56ea82aac95652d7d6b26da",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/ble/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/ble/driver.elf",
+      "mode": "100644",
+      "sha": "ab4933ffd0564f4f69ffb90526b7e65aeb7d796f",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/ble/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/ble/manifest.json",
+      "mode": "100644",
+      "sha": "1e5f41e77d6076688c63383134b0885e32a97e74",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/ble_buttons.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/ble_buttons.elf",
+      "mode": "100644",
+      "sha": "7732241da28b449c03b9e9a767d6bf6da755d9c0",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/ble_buttons.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/ble_buttons.json",
+      "mode": "100644",
+      "sha": "2733ab9c47908896141610d144ee2a8bcbc95ea5",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/ble_scanner.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/ble_scanner.elf",
+      "mode": "100644",
+      "sha": "b1a843c976215453f3ed703ae086d60aa67412e9",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/ble_scanner.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/ble_scanner.json",
+      "mode": "100644",
+      "sha": "f25584032957e44e8568d2da9990cf7b126b48e5",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/ble_touchpad.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/ble_touchpad.elf",
+      "mode": "100644",
+      "sha": "ebaf0797dba8f22def835c8988c3e51b59a86a60",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/ble_touchpad.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/ble_touchpad.json",
+      "mode": "100644",
+      "sha": "2b8545580060ded8d5528328d80870af63cfb59e",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/board.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/board.json",
+      "mode": "100644",
+      "sha": "c2a3dcad0a6afd82b18a149ac2576b144f4a3e47",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/boot.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/boot.json",
+      "mode": "100644",
+      "sha": "c33d2b751edfbdadffc6a9189bafabf07e8d4e18",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/calculator.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/calculator.elf",
+      "mode": "100644",
+      "sha": "a8e2aaec252998573a545acfdd5fb4cd84dcbca6",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/calculator.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/calculator.json",
+      "mode": "100644",
+      "sha": "bb5a2292a84ff321b86260a6fbd58ddaf44eb463",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/clock.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/clock.elf",
+      "mode": "100644",
+      "sha": "afb3572fc65fd94745217aef38f9c2075c23a4bf",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/clock.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/clock.json",
+      "mode": "100644",
+      "sha": "4d461110674efa70869168d547c0309a90aaf807",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/cohort.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/cohort.json",
+      "mode": "100644",
+      "sha": "079390209b22a647bbf857dbb4a8eecce5259ff1",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/countdown.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/countdown.elf",
+      "mode": "100644",
+      "sha": "12291c62a656a151f983a77bba4f6d95a08487e0",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/countdown.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/countdown.json",
+      "mode": "100644",
+      "sha": "f4ea44e37ff3649426dccf75d5acbdcd35022674",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/default.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/default.elf",
+      "mode": "100644",
+      "sha": "16d5dcffff3b4a3792020f270c0d70a7d1dcc555",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/default.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/default.json",
+      "mode": "100644",
+      "sha": "e19d4455739e8523c30d3f83b54d6bd06da0997e",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/file_browser.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/file_browser.elf",
+      "mode": "100644",
+      "sha": "3ccd9ccfcf02efe7ac8ce2a75ed34e086f5f828b",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/file_browser.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/file_browser.json",
+      "mode": "100644",
+      "sha": "ee0bbf557a6e7ee7c8f844cc67ec8971db178643",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/frequency_generator.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/frequency_generator.elf",
+      "mode": "100644",
+      "sha": "7550e231b59f17d1e23572cc31a90cf6d50d7a62",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/frequency_generator.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/frequency_generator.json",
+      "mode": "100644",
+      "sha": "38d816b2791d4a9d72cfb2abab8394f06c899b84",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/gpio/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/gpio/driver.elf",
+      "mode": "100644",
+      "sha": "05b2d70779dd939e13351c2b20475f0bd8401f8f",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/gpio/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/gpio/manifest.json",
+      "mode": "100644",
+      "sha": "f2bec530f745e99b92da2f68996a64c29b327088",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/haptic/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/haptic/driver.elf",
+      "mode": "100644",
+      "sha": "b6701c5408597d1e6022ee8602ad30594c449588",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/haptic/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/haptic/manifest.json",
+      "mode": "100644",
+      "sha": "8e9bd155027aec9c36e3afb383f5714ae02a7350",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/i2c/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/i2c/driver.elf",
+      "mode": "100644",
+      "sha": "c03d9b50488c0fc5365586d0b153df5f9a279873",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/i2c/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/i2c/manifest.json",
+      "mode": "100644",
+      "sha": "8641dc60ec629b0efa8c906ec3c4896ca141a881",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/imu/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/imu/driver.elf",
+      "mode": "100644",
+      "sha": "b5e5f32dfc9a1016c082f8a0a1eb7b3a89d4a352",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/imu/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/imu/manifest.json",
+      "mode": "100644",
+      "sha": "1371f77968a5be5f791820b3d7e0dfbf9830b960",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/lora/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/lora/driver.elf",
+      "mode": "100644",
+      "sha": "955d1ed55daf26962be37e7919268e2c2d280fd3",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/lora/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/lora/manifest.json",
+      "mode": "100644",
+      "sha": "0085c8fc1162329638a845f2531085f752617998",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/lora_messages.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/lora_messages.elf",
+      "mode": "100644",
+      "sha": "02249c576c6ba55ed6a0c9ebc5a5955130a19742",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/lora_messages.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/lora_messages.json",
+      "mode": "100644",
+      "sha": "b404edb925d78622ea96c1c8ce386bacd8649e91",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/mic/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/mic/driver.elf",
+      "mode": "100644",
+      "sha": "d08f0f075c6907fc20ccbc4b531f3630f4d0b60e",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/mic/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/mic/manifest.json",
+      "mode": "100644",
+      "sha": "f6a48237663f6c999b20a599389c7743fecabefc",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/ota_update.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/ota_update.elf",
+      "mode": "100644",
+      "sha": "3c6149bb36adaec41319539307ba5416d021de62",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/ota_update.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/ota_update.json",
+      "mode": "100644",
+      "sha": "857e59f39af0727fcb5d2fc18786d6f88568af00",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/panel/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/panel/driver.elf",
+      "mode": "100644",
+      "sha": "0ab609e6d8d16d9e86cfeb918965140a599180e1",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/panel/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/panel/manifest.json",
+      "mode": "100644",
+      "sha": "90edc1c681d652c24f9ccb8fe92c75279ca9c70e",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/pmu/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/pmu/driver.elf",
+      "mode": "100644",
+      "sha": "50866dfa143e090dd19f7f019b5e8c3f3756f336",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/pmu/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/pmu/manifest.json",
+      "mode": "100644",
+      "sha": "7032ea4df6efa86afc7c13e3c1f1b9b6f3451489",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/points_in_time.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/points_in_time.elf",
+      "mode": "100644",
+      "sha": "ae90e188c11900123f901b01239b841ea4d837c3",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/points_in_time.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/points_in_time.json",
+      "mode": "100644",
+      "sha": "2b48abd42c10b68b41290a1ef2d51cc00b2b1162",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/rtc/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/rtc/driver.elf",
+      "mode": "100644",
+      "sha": "b21f9b0f158f880b71b34d4551af43c801bd06e3",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/rtc/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/rtc/manifest.json",
+      "mode": "100644",
+      "sha": "929cdb2ae080ba386db6c24fa663d8bab8479e9c",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/s3-radio-iq/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/s3-radio-iq/driver.elf",
+      "mode": "100644",
+      "sha": "35e475353f6e479574d356117c875bb02c4ad5ae",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/s3-radio-iq/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/s3-radio-iq/manifest.json",
+      "mode": "100644",
+      "sha": "7e60bf1b7b0a3bb2c774576fe07e84d8518e7961",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/settings.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/settings.elf",
+      "mode": "100644",
+      "sha": "3b89f38cccdfadaf60f6e8ece4622b13010561c0",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/settings.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/settings.json",
+      "mode": "100644",
+      "sha": "2cc79c807b69c3dd1942339a31aa5c8b9e648242",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/speaker/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/speaker/driver.elf",
+      "mode": "100644",
+      "sha": "452674713a066c73025eb57d193236220455311c",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/speaker/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/speaker/manifest.json",
+      "mode": "100644",
+      "sha": "3efca3df276747fac1b5bdf111b3762b78df3747",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/springboard.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/springboard.elf",
+      "mode": "100644",
+      "sha": "e657e202ae8d6326907bb677edbaff42ead7e82d",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/springboard.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/springboard.json",
+      "mode": "100644",
+      "sha": "88272ed4bb92dd72e828e03cf04c6cdbfcee8645",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/stopwatch.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/stopwatch.elf",
+      "mode": "100644",
+      "sha": "ac55f6718de8c46c02a32ca4f340cccea5f5c452",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/stopwatch.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/stopwatch.json",
+      "mode": "100644",
+      "sha": "84d65d250504359179cce033ad17b2c87b0739d4",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/timecard.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/timecard.elf",
+      "mode": "100644",
+      "sha": "ef1986881d61b7706152b4ce93a7204d7042d3cb",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/timecard.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/timecard.json",
+      "mode": "100644",
+      "sha": "efa56f3f93451ac90ce96525ed46e980d2c6af73",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/touch/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/touch/driver.elf",
+      "mode": "100644",
+      "sha": "52e5546d7f3defefc60c0e0364a761b991426598",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/touch/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/touch/manifest.json",
+      "mode": "100644",
+      "sha": "523f4f9e325ec3ad1c69264c2f10f779dafb3dcf",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/update-apps/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/update-apps/driver.elf",
+      "mode": "100644",
+      "sha": "ee4978dc7f357f693f334bacfead6206dad9a082",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/update-apps/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/update-apps/manifest.json",
+      "mode": "100644",
+      "sha": "ad95e6dea0c454dd8e0b854df8d2ae4db5208dfb",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/update-fw/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/update-fw/driver.elf",
+      "mode": "100644",
+      "sha": "f1af267c180e7961a1ffca9bc02634e55a30065d",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/update-fw/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/update-fw/manifest.json",
+      "mode": "100644",
+      "sha": "5bdf7db8cd23dd3eb87a9adf864e2523b31f537d",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/waterfall.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/waterfall.elf",
+      "mode": "100644",
+      "sha": "4d82b578272e9a0cdc82f5e05c764a0cfedce06e",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/waterfall.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/waterfall.json",
+      "mode": "100644",
+      "sha": "81077c92c1168819e5223da9c3aaf9f45df124ef",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/wifi/driver.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/wifi/driver.elf",
+      "mode": "100644",
+      "sha": "f75411f1f74bbcf7e524e94a0fcef2e82db1dc1e",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/wifi/manifest.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/wifi/manifest.json",
+      "mode": "100644",
+      "sha": "0722a1d56e1a5163a85e0ca197350ce0a0ae9756",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/wifi_settings.elf",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/wifi_settings.elf",
+      "mode": "100644",
+      "sha": "3cecd91f72c37c10ae2ecd73cfadd8c58ae2a555",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/files/wifi_settings.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/files/wifi_settings.json",
+      "mode": "100644",
+      "sha": "3135f592d7e9cdac572186971ce2fcb26f9ae759",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/payload.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/payload.json",
+      "mode": "100644",
+      "sha": "e08cf0e52d6df465a3842467e5bdca0dc7134151",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.7/seed.zip",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/provisioning/watch-1.0.7/seed.zip",
+      "mode": "100644",
+      "sha": "1e30782a53efebe20bf75c6308f184a4ce83a650",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/watch_provisioning.py",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/scripts/watch_provisioning.py",
+      "mode": "100644",
+      "sha": "77c7d0edf3f47b202fcee8bb97a4ea39ffd28941",
+      "kind": "copied"
+    },
+    {
+      "original": "tests/test_watch_provisioning.py",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.7/source/tests/test_watch_provisioning.py",
+      "mode": "100644",
+      "sha": "564586b496c3593786471a1d16ead44ea9ac3dae",
+      "kind": "copied"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "pull_request": 93,
+  "original_head": "1cdfadad97d0efad792c4108fef3345599b4778b",
+  "reported_base": "81dbde86969615f7378cc03c5800960a9092e076",
+  "scope": "Historical source custody only. This archive is not a workflow, active source selection, installer, or evidence of current qualification.",
+  "files": [
+    {
+      "original": ".github/workflows/shared-app-native.yml",
+      "retained": ".github/workflows/shared-app-native.yml",
+      "mode": "100644",
+      "sha": "4469bf81b25e96fe367affbcf863ccf00c172650"
+    },
+    {
+      "original": ".github/workflows/shared-home-capacity.yml",
+      "retained": "docs/watch-source-history/shared-home-capacity/source/.github/workflows/shared-home-capacity.yml",
+      "mode": "100644",
+      "sha": "6b1d2015b6279cb0f57a947ca3c99fa3abe45002"
+    },
+    {
+      "original": "docs/shared-app-native/README.md",
+      "retained": "docs/shared-app-native/README.md",
+      "mode": "100644",
+      "sha": "551e265f12509c2f59fb06a0a72f72df23d4ba76"
+    },
+    {
+      "original": "docs/shared-app-native/baseline-1.1.46.json",
+      "retained": "docs/shared-app-native/baseline-1.1.46.json",
+      "mode": "100644",
+      "sha": "cd9dda22b0746b20c3696621376ccf303f138a95"
+    },
+    {
+      "original": "docs/shared-app-native/source-pins.json",
+      "retained": "docs/shared-app-native/source-pins.json",
+      "mode": "100644",
+      "sha": "531fec5ba304e9dc68b270007e0e9dc6b4790081"
+    },
+    {
+      "original": "docs/shared-home-capacity/source-pins.json",
+      "retained": "docs/watch-source-history/shared-home-capacity/source/docs/shared-home-capacity/source-pins.json",
+      "mode": "100644",
+      "sha": "e8f0223fe5152db45cc94d07cee798dc184e3c31"
+    },
+    {
+      "original": "profiles/shared-home-capacity.cmake",
+      "retained": "docs/watch-source-history/shared-home-capacity/source/profiles/shared-home-capacity.cmake",
+      "mode": "100644",
+      "sha": "d1b2dcee22113ecff47721aea90be7c79cc891b2"
+    },
+    {
+      "original": "scripts/build_shared_app_native.py",
+      "retained": "scripts/build_shared_app_native.py",
+      "mode": "100644",
+      "sha": "a62d29b1d346bf27079ab3092aa59b92e49e6522"
+    },
+    {
+      "original": "scripts/build_shared_home_capacity.py",
+      "retained": "docs/watch-source-history/shared-home-capacity/source/scripts/build_shared_home_capacity.py",
+      "mode": "100644",
+      "sha": "8d771e3b2a37ccb1eee21e197676a3da627766a9"
+    },
+    {
+      "original": "scripts/fetch_shared_app_native_baseline.py",
+      "retained": "scripts/fetch_shared_app_native_baseline.py",
+      "mode": "100644",
+      "sha": "9dd4e5db364d05a53cd31326a90cbd38f1dc52ea"
+    },
+    {
+      "original": "scripts/native_idf61_candidate.py",
+      "retained": "docs/watch-source-history/shared-home-capacity/source/scripts/native_idf61_candidate.py",
+      "mode": "100644",
+      "sha": "10c77a35075d62ffeac895ec1e7de6cb216fb249"
+    },
+    {
+      "original": "scripts/package_shared_app_native.py",
+      "retained": "scripts/package_shared_app_native.py",
+      "mode": "100644",
+      "sha": "feea4c626af7b27918182901a58d384fa7ac3ca1"
+    },
+    {
+      "original": "scripts/run_shared_app_native_ci.sh",
+      "retained": "scripts/run_shared_app_native_ci.sh",
+      "mode": "100755",
+      "sha": "696bbfac641b83ad2447ecba815c05a122cd15bd"
+    },
+    {
+      "original": "scripts/run_shared_home_capacity_ci.sh",
+      "retained": "docs/watch-source-history/shared-home-capacity/source/scripts/run_shared_home_capacity_ci.sh",
+      "mode": "100755",
+      "sha": "309149cf4e31e7b6ac00abb22c118facf326b976"
+    },
+    {
+      "original": "scripts/shared_app_native_admission.py",
+      "retained": "scripts/shared_app_native_admission.py",
+      "mode": "100644",
+      "sha": "f2e41cb494fe5e1b7cc5a9f35a3eea35fa59c603"
+    },
+    {
+      "original": "scripts/shared_home_capacity.py",
+      "retained": "docs/watch-source-history/shared-home-capacity/source/scripts/shared_home_capacity.py",
+      "mode": "100644",
+      "sha": "466aa6bf3cc4fa1aaff988d96ca77d7b48224046"
+    },
+    {
+      "original": "scripts/test_shared_app_native_admission.py",
+      "retained": "scripts/test_shared_app_native_admission.py",
+      "mode": "100644",
+      "sha": "f582924846595fe52b814ac47052041daf168a3e"
+    },
+    {
+      "original": "scripts/test_shared_app_native_fetch.py",
+      "retained": "scripts/test_shared_app_native_fetch.py",
+      "mode": "100644",
+      "sha": "9e0950dc7a9c68f96484f90c0099a7397719b86b"
+    },
+    {
+      "original": "scripts/test_shared_app_native_package.py",
+      "retained": "scripts/test_shared_app_native_package.py",
+      "mode": "100644",
+      "sha": "599d521bb409536e0dca439bdb9c9696ff09d5d7"
+    },
+    {
+      "original": "scripts/test_shared_home_capacity.py",
+      "retained": "docs/watch-source-history/shared-home-capacity/source/scripts/test_shared_home_capacity.py",
+      "mode": "100644",
+      "sha": "3cef82f6fdbe0d7e99ea5184ffeb66bfde283e1c"
+    },
+    {
+      "original": "tests/shared_app_native/test_builder.py",
+      "retained": "tests/shared_app_native/test_builder.py",
+      "mode": "100644",
+      "sha": "193631e76573f5224d1e4070e33837ebab46997c"
+    }
+  ]
+}

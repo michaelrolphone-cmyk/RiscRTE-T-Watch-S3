@@ -1,0 +1,158 @@
+{
+  "pull_request": 54,
+  "original_head": "4e8970a911953e00a7fb25a3062fc2266fe65107",
+  "reported_base": "a0f2894bb3513d024653e71ce7e52733804e19e8",
+  "scope": "Historical upgrade/bridge recipe and modeled preservation; not initial provisioning or a device result.",
+  "total_file_versions": 983,
+  "matched_active": 962,
+  "archive_files": [
+    {
+      "original": ".github/workflows/preserving-proof-source.yml",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/.github/workflows/preserving-proof-source.yml",
+      "mode": "100644",
+      "sha": "d4bf1be2ab9ec776edb7d4dceae70e44c591c1c0",
+      "kind": "copied"
+    },
+    {
+      "original": "apps/preserving-update-profile.json",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/apps/preserving-update-profile.json",
+      "mode": "100644",
+      "sha": "9ea91857a43852150628f55fabf679aaa9e5db14",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/evidence/watch117-preserving/qualification.json",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/docs/evidence/watch117-preserving/qualification.json",
+      "mode": "100644",
+      "sha": "c05241b61442affd32dba5099111b4a640d9bb7b",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/evidence/watch117-preserving/source-custody.json",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/docs/evidence/watch117-preserving/source-custody.json",
+      "mode": "100644",
+      "sha": "7422564145271f88bb680746f9274c00f6f18ebf",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/evidence/watch117-preserving/verifier-followup.json",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/docs/evidence/watch117-preserving/verifier-followup.json",
+      "mode": "100644",
+      "sha": "17020a3181764bf5529929cfea04c63f213422a7",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/preserving-watch-updates.md",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/docs/preserving-watch-updates.md",
+      "mode": "100644",
+      "sha": "a618c16f4c4f6880aa66eaffa7e686c5a4b90c6d",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/bound_preserving_watch_update.py",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/scripts/bound_preserving_watch_update.py",
+      "mode": "100644",
+      "sha": "bebe0f041eda0a7f58239e54e05b9883354cf722",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/build_preserving_watch_update.py",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/scripts/build_preserving_watch_update.py",
+      "mode": "100644",
+      "sha": "89add29bfd7b68da3270c5300c56d79f4dc9c30c",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/check_preserving_source_custody.py",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/scripts/check_preserving_source_custody.py",
+      "mode": "100644",
+      "sha": "481ddecb62d0718351e7cb290dca1699761b3fdb",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/check_runtime_store_admission.py",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/scripts/check_runtime_store_admission.py",
+      "mode": "100644",
+      "sha": "78f5c44e71d3c0d61d7d73fabd43fbd16f092006",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/test_bound_package_mutations.py",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/scripts/test_bound_package_mutations.py",
+      "mode": "100644",
+      "sha": "011e89c5b586ced7c045dc1324a2ce409956902f",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/test_bound_preserving_upgrade.py",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/scripts/test_bound_preserving_upgrade.py",
+      "mode": "100644",
+      "sha": "596858f787e0d2e4b7c551917ed34786885ff86b",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/test_bound_update_service.py",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/scripts/test_bound_update_service.py",
+      "mode": "100644",
+      "sha": "7c15378d861d8316a8b22a46d16ed1221aeed8e7",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/test_next_watch_upgrade.py",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/scripts/test_next_watch_upgrade.py",
+      "mode": "100644",
+      "sha": "0b9c17b602b52768a83f561672da4a50186f50a9",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/test_preserving_update_service.py",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/scripts/test_preserving_update_service.py",
+      "mode": "100644",
+      "sha": "ea13aeafd00efb93091d52ec2256b7c41613a18b",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/test_preserving_watch_chain.py",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/scripts/test_preserving_watch_chain.py",
+      "mode": "100644",
+      "sha": "6d12181984eacc517a3130c470835075d4703606",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/test_preserving_watch_upgrade.py",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/scripts/test_preserving_watch_upgrade.py",
+      "mode": "100644",
+      "sha": "9d90b781a803b9aa1a40b34b5ad49eceed93da33",
+      "kind": "copied"
+    },
+    {
+      "original": "tests/preserving_update_service.cpp",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/tests/preserving_update_service.cpp",
+      "mode": "100644",
+      "sha": "e0cacaf91190004618c65ce271bd567cf64f3c01",
+      "kind": "copied"
+    },
+    {
+      "original": "tests/test_current_execution_sources.py",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/tests/test_current_execution_sources.py",
+      "mode": "100644",
+      "sha": "924d04a821568a964907d4bcb05d92b4572b8d12",
+      "kind": "copied"
+    },
+    {
+      "original": "tests/test_native_composition_admission.py",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/tests/test_native_composition_admission.py",
+      "mode": "100644",
+      "sha": "0f770140b6cac23033eb42e455a80c423ea570c5",
+      "kind": "copied"
+    },
+    {
+      "original": "tests/test_preserving_verifier_guards.py",
+      "retained": "docs/watch-source-history/preserving-update-1.0.17/source/tests/test_preserving_verifier_guards.py",
+      "mode": "100644",
+      "sha": "a7c206751cdd81de5c5ae5e8e1d3e4a5ec459103",
+      "kind": "copied"
+    }
+  ],
+  "matched_active_receipt": "ACTIVE-BLOBS.tsv contains mode, original blob SHA and path at retained PR head. Both independent PR versions were validated against exact original head trees."
+}

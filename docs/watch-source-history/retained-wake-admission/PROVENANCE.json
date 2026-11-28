@@ -1,0 +1,38 @@
+{
+  "pull_request": 45,
+  "original_head": "9d0c192364d98e4ad65f4c5469fd5981ce094249",
+  "reported_base": "649b897ae928b388c2d1e125f88f7390e827bf79",
+  "scope": "Historical source custody only. This archive is not a workflow, active source selection, installer, or evidence of current qualification.",
+  "files": [
+    {
+      "original": ".github/workflows/retained-wake-admission.yml",
+      "retained": "docs/watch-source-history/retained-wake-admission/source/.github/workflows/retained-wake-admission.yml",
+      "mode": "100644",
+      "sha": "0c04dfcd60a0b42ed5d1ea943c9a8aa86570a2eb"
+    },
+    {
+      "original": "docs/RETAINED_WAKE_ADMISSION.md",
+      "retained": "docs/watch-source-history/retained-wake-admission/source/docs/RETAINED_WAKE_ADMISSION.md",
+      "mode": "100644",
+      "sha": "e232efee383a674a69d18399c0d24f09deae20f2"
+    },
+    {
+      "original": "scripts/check_runtime_store_admission.py",
+      "retained": "docs/watch-source-history/retained-wake-admission/source/scripts/check_runtime_store_admission.py",
+      "mode": "100644",
+      "sha": "2cbb816f39e35d4d0fdc9f581ce7f1597446cabd"
+    },
+    {
+      "original": "scripts/test_retained_wake_store_admission.py",
+      "retained": "docs/watch-source-history/retained-wake-admission/source/scripts/test_retained_wake_store_admission.py",
+      "mode": "100644",
+      "sha": "342a9745738a104bf5b69369d8f249415cb9514a"
+    },
+    {
+      "original": "tests/runtime_store_admission.cpp",
+      "retained": "docs/watch-source-history/retained-wake-admission/source/tests/runtime_store_admission.cpp",
+      "mode": "100644",
+      "sha": "e10592faa4e0a883acff9aa6238f4953821a1b11"
+    }
+  ]
+}

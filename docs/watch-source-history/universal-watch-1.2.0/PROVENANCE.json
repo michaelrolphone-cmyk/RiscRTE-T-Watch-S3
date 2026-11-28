@@ -1,0 +1,56 @@
+{
+  "pull_request": 73,
+  "original_head": "39edeaa7fdc4e2261a6c1a93661b20323395b83d",
+  "reported_base": "649b897ae928b388c2d1e125f88f7390e827bf79",
+  "scope": "Historical source custody only. This archive is not a workflow, active source selection, installer, or evidence of current qualification.",
+  "files": [
+    {
+      "original": ".github/workflows/universal-watch.yml",
+      "retained": "docs/watch-source-history/universal-watch-1.2.0/source/.github/workflows/universal-watch.yml",
+      "mode": "100644",
+      "sha": "ce8142ee0d5a06f9e31e80e2dea9218e185d4b46"
+    },
+    {
+      "original": "docs/UNIVERSAL_WATCH_1.2.0.md",
+      "retained": "docs/watch-source-history/universal-watch-1.2.0/source/docs/UNIVERSAL_WATCH_1.2.0.md",
+      "mode": "100644",
+      "sha": "ebb492ace69710b90d1674f56c2e6c928b0d26b9"
+    },
+    {
+      "original": "profiles/shared-home.json",
+      "retained": "docs/watch-source-history/universal-watch-1.2.0/source/profiles/shared-home.json",
+      "mode": "100644",
+      "sha": "9b3a302dc645c90758efc8d8f108786a34ed8303"
+    },
+    {
+      "original": "profiles/universal-native.ini",
+      "retained": "docs/watch-source-history/universal-watch-1.2.0/source/profiles/universal-native.ini",
+      "mode": "100644",
+      "sha": "43fb9bf72c9151c372cca87e0a28d61acc7d8381"
+    },
+    {
+      "original": "scripts/assemble_watch_universal.py",
+      "retained": "docs/watch-source-history/universal-watch-1.2.0/source/scripts/assemble_watch_universal.py",
+      "mode": "100644",
+      "sha": "7851415f2c87a5df4cb13b629b34537a69ef3c7b"
+    },
+    {
+      "original": "scripts/universal_admission.py",
+      "retained": "docs/watch-source-history/universal-watch-1.2.0/source/scripts/universal_admission.py",
+      "mode": "100644",
+      "sha": "d5a3915d94dae3002ab29be113ec7fbf952f6d47"
+    },
+    {
+      "original": "scripts/universal_native.py",
+      "retained": "docs/watch-source-history/universal-watch-1.2.0/source/scripts/universal_native.py",
+      "mode": "100644",
+      "sha": "52a436f680318b02bb112e27d9403be9d297e94d"
+    },
+    {
+      "original": "tests/test_universal_composition.py",
+      "retained": "docs/watch-source-history/universal-watch-1.2.0/source/tests/test_universal_composition.py",
+      "mode": "100644",
+      "sha": "7a08b465ce14259407df0f3b9944a20b27fd189a"
+    }
+  ]
+}
