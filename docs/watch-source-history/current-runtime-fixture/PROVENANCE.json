@@ -1,0 +1,26 @@
+{
+  "pull_request": 81,
+  "original_head": "364bdd9ba58edd3f6fe1dc16d361db53d6de81af",
+  "reported_base": "b7bb36124abe2906d0dda33f0d4a8ce313aeadcb",
+  "scope": "Historical source custody only. This archive is not a workflow, active source selection, installer, or evidence of current qualification.",
+  "files": [
+    {
+      "original": "docs/native-idf61/CURRENT_RUNTIME_FIXTURE.md",
+      "retained": "docs/watch-source-history/current-runtime-fixture/source/docs/native-idf61/CURRENT_RUNTIME_FIXTURE.md",
+      "mode": "100644",
+      "sha": "f22fb060bf79feddd188cd1c8df323bf5a2dcb24"
+    },
+    {
+      "original": "scripts/native_idf61_qualification.py",
+      "retained": "docs/watch-source-history/current-runtime-fixture/source/scripts/native_idf61_qualification.py",
+      "mode": "100644",
+      "sha": "ac71796b7d3b8fc983cc14bbddaf5de14bfe1674"
+    },
+    {
+      "original": "tests/test_current_native_fixture.py",
+      "retained": "docs/watch-source-history/current-runtime-fixture/source/tests/test_current_native_fixture.py",
+      "mode": "100644",
+      "sha": "edd9d52b5e15165c6da1714cc757c0c67f94cd51"
+    }
+  ]
+}
