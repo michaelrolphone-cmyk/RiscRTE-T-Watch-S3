@@ -1,0 +1,52 @@
+{
+  "pull_request": 61,
+  "original_head": "0bb5bb60bec985732ebfa7f938b49d6453e423b6",
+  "reported_base": "649b897ae928b388c2d1e125f88f7390e827bf79",
+  "scope": "Historical copied asynchronous provider; not selected runtime source.",
+  "total_file_versions": 6,
+  "matched_active": 0,
+  "archive_files": [
+    {
+      "original": "drivers/twatch_wifi/ASYNC_LIFECYCLE.md",
+      "retained": "docs/watch-source-history/wifi-provider-0.2.1/source/drivers/twatch_wifi/ASYNC_LIFECYCLE.md",
+      "mode": "100644",
+      "sha": "16ba06493612c92f6814fcc72591516d74c79c7e",
+      "kind": "copied"
+    },
+    {
+      "original": "drivers/twatch_wifi/WifiApi.h",
+      "retained": "docs/watch-source-history/wifi-provider-0.2.1/source/drivers/twatch_wifi/WifiApi.h",
+      "mode": "100644",
+      "sha": "c2320f70d5b1633448739f7f97ad5c13e31d6ac9",
+      "kind": "copied"
+    },
+    {
+      "original": "drivers/twatch_wifi/driver.c",
+      "retained": "docs/watch-source-history/wifi-provider-0.2.1/source/drivers/twatch_wifi/driver.c",
+      "mode": "100644",
+      "sha": "270b83731b177d8ae54e457408108e05d80329e9",
+      "kind": "copied"
+    },
+    {
+      "original": "drivers/twatch_wifi/manifest.json",
+      "retained": "docs/watch-source-history/wifi-provider-0.2.1/source/drivers/twatch_wifi/manifest.json",
+      "mode": "100644",
+      "sha": "9103e7b857557a9352580d9f41e5510e1a2f1a6f",
+      "kind": "copied"
+    },
+    {
+      "original": "sdk/driver/GardenRadioAsyncV1.h",
+      "retained": "docs/watch-source-history/wifi-provider-0.2.1/source/sdk/driver/GardenRadioAsyncV1.h",
+      "mode": "100644",
+      "sha": "556fff5f82ea788d539e8d8b632aacd2828ca105",
+      "kind": "copied"
+    },
+    {
+      "original": "sdk/driver/RiscRadioAsyncV1.h",
+      "retained": "docs/watch-source-history/wifi-provider-0.2.1/source/sdk/driver/RiscRadioAsyncV1.h",
+      "mode": "100644",
+      "sha": "a32b860b0f576f15737c1cdfcb472c3e784e007f",
+      "kind": "copied"
+    }
+  ]
+}

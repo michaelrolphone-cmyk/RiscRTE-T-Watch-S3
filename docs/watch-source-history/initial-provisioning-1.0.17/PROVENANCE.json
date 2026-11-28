@@ -1,0 +1,130 @@
+{
+  "pull_request": 53,
+  "original_head": "36a460583657debf1fa62c6cee153d1a858d3c1f",
+  "reported_base": "a0f2894bb3513d024653e71ce7e52733804e19e8",
+  "scope": "Historical 1.0.17 initial provisioning only; not a preserving device upgrade.",
+  "total_file_versions": 978,
+  "matched_active": 961,
+  "archive_files": [
+    {
+      "original": "docs/WATCH_IMAGE_PROVISIONING.md",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.17/source/docs/WATCH_IMAGE_PROVISIONING.md",
+      "mode": "100644",
+      "sha": "9dd016acc692e60cb52ee97b5117fad5e321e85f",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/provisioning/watch-1.0.17/https-verification.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.17/source/docs/provisioning/watch-1.0.17/https-verification.json",
+      "mode": "100644",
+      "sha": "9de0cc64fdac55c1fd15a34846444756af37da9e",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/provisioning/watch-1.0.17/private-composition-verification.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.17/source/docs/provisioning/watch-1.0.17/private-composition-verification.json",
+      "mode": "100644",
+      "sha": "a2c4235d14d7b1fc08f98d944ae2b5ed42ebe3a8",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/provisioning/watch-1.0.17/reconstructed-wrapper-tests.log",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.17/source/docs/provisioning/watch-1.0.17/reconstructed-wrapper-tests.log",
+      "mode": "100644",
+      "sha": "57510b0ee83dcbb1b6a269ebe6759da7d20875c2",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/provisioning/watch-1.0.17/source-receipt.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.17/source/docs/provisioning/watch-1.0.17/source-receipt.json",
+      "mode": "100644",
+      "sha": "9ee74a107550ef1e0376b5c3a0c328e3450f8c7a",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/provisioning/watch-1.0.17/watch-recipe-sources.bundle",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.17/source/docs/provisioning/watch-1.0.17/watch-recipe-sources.bundle",
+      "mode": "100644",
+      "sha": "54af88bfb08020e13940e3c926da4cb2f5427dd7",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.17-deployment/COMPLETE",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.17/source/provisioning/watch-1.0.17-deployment/COMPLETE",
+      "mode": "100644",
+      "sha": "adcb2c65e99661e247d2f0f98db20be6eadf3fe7",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.17-deployment/deployment.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.17/source/provisioning/watch-1.0.17-deployment/deployment.json",
+      "mode": "100644",
+      "sha": "d2b10b36d08c7ae15543b474b89a1dbe0b85a2ee",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.17-deployment/inventory.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.17/source/provisioning/watch-1.0.17-deployment/inventory.json",
+      "mode": "100644",
+      "sha": "84862052b19fb8ad31375b3afe9052cc6141df93",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.17/COMPLETE",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.17/source/provisioning/watch-1.0.17/COMPLETE",
+      "mode": "100644",
+      "sha": "78f2931cd45d59ea4961a4580d7eaebdb7aaa888",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.17/LICENSES.zip",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.17/source/provisioning/watch-1.0.17/LICENSES.zip",
+      "mode": "100644",
+      "sha": "accb806e859ac5f5f70f42a35327c3aad48b2fea",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.17/binding.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.17/source/provisioning/watch-1.0.17/binding.json",
+      "mode": "100644",
+      "sha": "72f9df32d37e4b3486bce8d90ffea88a0f8c8817",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.17/image.bin",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.17/source/provisioning/watch-1.0.17/image.bin",
+      "mode": "100644",
+      "sha": "5a431f8620aa016e46b5e0f03740c2d9d0508368",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.17/payload.json",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.17/source/provisioning/watch-1.0.17/payload.json",
+      "mode": "100644",
+      "sha": "dccde71d54631bc02448596942bd65cfc8e94d2b",
+      "kind": "copied"
+    },
+    {
+      "original": "provisioning/watch-1.0.17/seed.zip",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.17/source/provisioning/watch-1.0.17/seed.zip",
+      "mode": "100644",
+      "sha": "8b361a537da883f0279f89b4e1d37ecaa94986b3",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/test_watch_image_provisioning.py",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.17/source/scripts/test_watch_image_provisioning.py",
+      "mode": "100644",
+      "sha": "9e0dc91339d624d84c2ddbfddac55a1e8de79677",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/watch_image_provisioning.py",
+      "retained": "docs/watch-source-history/initial-provisioning-1.0.17/source/scripts/watch_image_provisioning.py",
+      "mode": "100644",
+      "sha": "6a37685d7e347a00a3c9336d93f4a8e4c4a71060",
+      "kind": "copied"
+    }
+  ],
+  "matched_active_receipt": "ACTIVE-BLOBS.tsv contains mode, original blob SHA and path at retained PR head. Both independent PR versions were validated against exact original head trees."
+}

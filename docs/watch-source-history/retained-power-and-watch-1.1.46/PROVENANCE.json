@@ -1,0 +1,262 @@
+{
+  "pull_request": 88,
+  "original_head": "7b6aca25a078d94b76acd296acc3a4fd80cbd4b4",
+  "reported_base": "81dbde86969615f7378cc03c5800960a9092e076",
+  "scope": "Historical retained-power, low-battery and Watch 1.1.46 evidence; not active configuration.",
+  "total_file_versions": 36,
+  "matched_active": 0,
+  "archive_files": [
+    {
+      "original": ".github/workflows/provisioning-release-contracts.yml",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/.github/workflows/provisioning-release-contracts.yml",
+      "mode": "100644",
+      "sha": "ddb2f9b0354afd8cdd9386579ab40ed56ec37412",
+      "kind": "copied"
+    },
+    {
+      "original": ".github/workflows/retained-home-low-battery.yml",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/.github/workflows/retained-home-low-battery.yml",
+      "mode": "100644",
+      "sha": "509e50d2b6f0cc7548ea8a92baa908327e49ac24",
+      "kind": "copied"
+    },
+    {
+      "original": ".github/workflows/retained-power-qualification.yml",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/.github/workflows/retained-power-qualification.yml",
+      "mode": "100644",
+      "sha": "a4e4c14f3df3f9db64dacb530616ecf202e32463",
+      "kind": "copied"
+    },
+    {
+      "original": ".github/workflows/watch-payload-1146-audit.yml",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/.github/workflows/watch-payload-1146-audit.yml",
+      "mode": "100644",
+      "sha": "1926001118cfabedba5f81b9f4b4606a8666ca27",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/retained-power/README.md",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/docs/retained-power/README.md",
+      "mode": "100644",
+      "sha": "6ffdc5a2485221c062bfc4c9d782f9df50e845d6",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/retained-power/evidence/d3829b6/artifacts.json",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/docs/retained-power/evidence/d3829b6/artifacts.json",
+      "mode": "100644",
+      "sha": "1793a7e084abdadba6b22353b48709903ecde7ed",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/retained-power/evidence/d3829b6/artifacts.zip",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/docs/retained-power/evidence/d3829b6/artifacts.zip",
+      "mode": "100644",
+      "sha": "d536f3ab2c19cc28502d84e8a11e052c84e81d4e",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/retained-power/evidence/d3829b6/boundaries.json",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/docs/retained-power/evidence/d3829b6/boundaries.json",
+      "mode": "100644",
+      "sha": "14993f0eee75f430eaa6f2a30abdd56dded572cf",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/retained-power/evidence/d3829b6/ci.json",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/docs/retained-power/evidence/d3829b6/ci.json",
+      "mode": "100644",
+      "sha": "20d931659ff7cad08054c4c15a62c59631a23252",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/retained-power/evidence/d3829b6/source-checks.json",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/docs/retained-power/evidence/d3829b6/source-checks.json",
+      "mode": "100644",
+      "sha": "15f53e4689a48d5a8253cf6236b852691b4fe22d",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/retained-power/evidence/d3829b6/sources.zip",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/docs/retained-power/evidence/d3829b6/sources.zip",
+      "mode": "100644",
+      "sha": "e06db6be7eb0df726efbe8da1b0b3ddc6242592b",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/retained-power/low-battery/README.md",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/docs/retained-power/low-battery/README.md",
+      "mode": "100644",
+      "sha": "6111caef8dbb8ac1bac215a7a9bec4b9ffd88962",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/retained-power/low-battery/evidence/893f69f/ci-identity.json",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/docs/retained-power/low-battery/evidence/893f69f/ci-identity.json",
+      "mode": "100644",
+      "sha": "046e521afe18320ddd4eb39c99a7d9e87190a661",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/retained-power/low-battery/evidence/893f69f/home-low-battery.json",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/docs/retained-power/low-battery/evidence/893f69f/home-low-battery.json",
+      "mode": "100644",
+      "sha": "2c3d158d583972146707d5af0f15a742473aeeb2",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/retained-power/low-battery/evidence/893f69f/logs.json",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/docs/retained-power/low-battery/evidence/893f69f/logs.json",
+      "mode": "100644",
+      "sha": "9059ad4404ed97d8aac6d249d3d9f436fe9d7cf2",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/retained-power/low-battery/evidence/893f69f/manifest.json",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/docs/retained-power/low-battery/evidence/893f69f/manifest.json",
+      "mode": "100644",
+      "sha": "e55922e5d33cb4438754f791d8333d684b2bd6f5",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/watch-payload-admission-1.1.46/README.md",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/docs/watch-payload-admission-1.1.46/README.md",
+      "mode": "100644",
+      "sha": "d20156567d5b27d0f49991dce658940fdc72c8ed",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/watch-payload-admission-1.1.46/core-feed.json",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/docs/watch-payload-admission-1.1.46/core-feed.json",
+      "mode": "100644",
+      "sha": "dc8102749ecca29d79adef0df09459b39c47a5d7",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/watch-payload-admission-1.1.46/inventory-consumers.json",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/docs/watch-payload-admission-1.1.46/inventory-consumers.json",
+      "mode": "100644",
+      "sha": "334362ca9c7a4977254f90d9c069910226ce1e67",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/watch-payload-admission-1.1.46/inventory-consumers.md",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/docs/watch-payload-admission-1.1.46/inventory-consumers.md",
+      "mode": "100644",
+      "sha": "2fd3bc45f4131b32b2bb73353ecc88e852101d09",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/watch-payload-admission-1.1.46/release-metadata.json",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/docs/watch-payload-admission-1.1.46/release-metadata.json",
+      "mode": "100644",
+      "sha": "7c05aad094356c6cce427d64ecd0c7f7133a504b",
+      "kind": "copied"
+    },
+    {
+      "original": "docs/watch-payload-admission-1.1.46/source-lock.json",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/docs/watch-payload-admission-1.1.46/source-lock.json",
+      "mode": "100644",
+      "sha": "ea85e9cc3b35afb240a819f52205d70138e04851",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/provisioning_release.py",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/scripts/provisioning_release.py",
+      "mode": "100644",
+      "sha": "51eb92ca1a323eaf58e4e778425bd31a54e9c9e1",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/test_provisioning_release.py",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/scripts/test_provisioning_release.py",
+      "mode": "100644",
+      "sha": "c8fbb19019b2e88b18260118fd24a32a08bc307c",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/test_watch_payload_1146_audit.py",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/scripts/test_watch_payload_1146_audit.py",
+      "mode": "100644",
+      "sha": "75411411789e1bf126447e0fd2f83c55165a43bf",
+      "kind": "copied"
+    },
+    {
+      "original": "scripts/watch_payload_1146_audit.py",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/scripts/watch_payload_1146_audit.py",
+      "mode": "100644",
+      "sha": "89f7562730de7bc5a54619dddbfe1a69533b4647",
+      "kind": "copied"
+    },
+    {
+      "original": "tests/retained_power/home_low_battery.c",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/tests/retained_power/home_low_battery.c",
+      "mode": "100644",
+      "sha": "8c7f9dc3219d2c944aab813d665c5db0f7c11207",
+      "kind": "copied"
+    },
+    {
+      "original": "tests/retained_power/home_low_battery.py",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/tests/retained_power/home_low_battery.py",
+      "mode": "100644",
+      "sha": "884a321bb6ec7871fe5c6d07ee85e78bb4821049",
+      "kind": "copied"
+    },
+    {
+      "original": "tests/retained_power/home_profile.c",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/tests/retained_power/home_profile.c",
+      "mode": "100644",
+      "sha": "0d9ce38afdca93ee87bea095d567a8c5225a4e47",
+      "kind": "copied"
+    },
+    {
+      "original": "tests/retained_power/home_profile.py",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/tests/retained_power/home_profile.py",
+      "mode": "100644",
+      "sha": "d626fffcd6c499a593ccd12a111e9fafefa8aeca",
+      "kind": "copied"
+    },
+    {
+      "original": "tests/retained_power/qualify.py",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/tests/retained_power/qualify.py",
+      "mode": "100644",
+      "sha": "fe58c0d88652a171430e2e7fef4443be8480ceca",
+      "kind": "copied"
+    },
+    {
+      "original": "tests/retained_power/run_boundaries.py",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/tests/retained_power/run_boundaries.py",
+      "mode": "100644",
+      "sha": "4e11ab273ca34a88fe9e1dbadb02eb90a530d14e",
+      "kind": "copied"
+    },
+    {
+      "original": "tests/retained_power/settings_profile.c",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/tests/retained_power/settings_profile.c",
+      "mode": "100644",
+      "sha": "28197f119b639361ac3308752d0cc06578181d06",
+      "kind": "copied"
+    },
+    {
+      "original": "tests/retained_power/settings_profile.py",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/tests/retained_power/settings_profile.py",
+      "mode": "100644",
+      "sha": "28cd7f25dc169b17bc6226cb3fadf88798b3336d",
+      "kind": "copied"
+    },
+    {
+      "original": "tests/retained_power/source_checks.py",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/tests/retained_power/source_checks.py",
+      "mode": "100644",
+      "sha": "02081a524a867c6c97f8db49c7174b594ae20ae4",
+      "kind": "copied"
+    },
+    {
+      "original": "tests/retained_power/test_qualification.py",
+      "retained": "docs/watch-source-history/retained-power-and-watch-1.1.46/source/tests/retained_power/test_qualification.py",
+      "mode": "100644",
+      "sha": "edabb0fddd49032e999fc0f19403faf30263c320",
+      "kind": "copied"
+    }
+  ]
+}
