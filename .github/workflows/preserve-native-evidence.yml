@@ -1,0 +1,72 @@
+name: Preserve exact T-Watch CI evidence
+on:
+  pull_request:
+    paths:
+      - .github/workflows/preserve-native-evidence.yml
+      - docs/watch-source-history/native-evidence-lock.json
+permissions:
+  contents: read
+  actions: read
+jobs:
+  preserve:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        input: [13417865893, 13416614448]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SOURCE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+      INPUT_ID: ${{ matrix.input }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.SOURCE_SHA }}
+          persist-credentials: false
+      - name: Verify and retain the original ZIP verbatim
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+          test "$GITHUB_REPOSITORY" = michaelrolphone-cmyk/RiscRTE-T-Watch-S3
+          lock=docs/watch-source-history/native-evidence-lock.json
+          entry="$(jq -ce --argjson id "$INPUT_ID" '.inputs | map(select(.id==$id)) | if length==1 then .[0] else error("not an exact input") end' "$lock")"
+          run_id="$(jq -r .run <<<"$entry")"
+          mkdir -p "$RUNNER_TEMP/evidence"
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" > "$RUNNER_TEMP/native-run.json"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$INPUT_ID" > "$RUNNER_TEMP/native-artifact.json"
+          export ENTRY="$entry"
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          t = Path(os.environ['RUNNER_TEMP'])
+          row = json.loads(os.environ['ENTRY'])
+          run = json.loads((t/'native-run.json').read_bytes())
+          artifact = json.loads((t/'native-artifact.json').read_bytes())
+          assert run['id'] == row['run'] and run['head_sha'] == row['sha']
+          assert run['conclusion'] == 'success' and run['path'] == row['workflow']
+          assert run['repository']['id'] == row['repo_id']
+          assert artifact['id'] == row['id'] and artifact['name'] == row['name']
+          assert artifact['workflow_run']['id'] == row['run']
+          assert artifact['workflow_run']['head_sha'] == row['sha']
+          assert artifact['workflow_run']['repository_id'] == row['repo_id']
+          assert artifact['digest'] == row['digest'] and artifact['size_in_bytes'] == row['bytes']
+          assert artifact['expires_at'] == row['expires_at'] and not artifact['expired']
+          PY
+          target="$RUNNER_TEMP/evidence/original-$INPUT_ID.zip"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$INPUT_ID/zip" > "$target"
+          expected="$(jq -r .digest <<<"$entry")"
+          printf '%s  %s\n' "${expected#sha256:}" "$target" | sha256sum --check --strict
+          test "$(stat -c %s "$target")" = "$(jq -r .bytes <<<"$entry")"
+          jq -n --argjson original "$entry" --arg head "$SOURCE_SHA" '{original:$original, retention_source:$head, purpose:"exact historical CI bytes only; no install, release or device result"}' > "$RUNNER_TEMP/evidence/receipt.json"
+          test -z "$(git status --porcelain)"
+      - name: Retain in the same repository's Actions evidence
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: retained-exact-native-${{ matrix.input }}
+          path: ${{ runner.temp }}/evidence/
+          if-no-files-found: error
+          retention-days: 90
+          compression-level: 0
